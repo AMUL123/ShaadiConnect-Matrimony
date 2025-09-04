@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./bootstrap-5.3.8-dist/js/bootstrap.js">
+    <title>MATRIMONY</title>
+    <style>
+       
+        .container-main {
+            display: flex;
+            gap: 20px;
+            width: 90%;
+            margin: auto;
+            margin-top: 20px;
+        }
+      body {
+        width: 100%;
+        height: 100vh;
+        margin: 0;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'><path fill='rgb(232,3,41)' fill-opacity='1' d='M0,32L26.7,69.3C53.3,107,107,181,160,218.7C213.3,256,267,256,320,245.3C373.3,235,427,213,480,181.3C533.3,149,587,107,640,122.7C693.3,139,747,213,800,208C853.3,203,907,117,960,74.7C1013.3,32,1067,32,1120,32C1173.3,32,1227,32,1280,26.7C1333.3,21,1387,11,1413,5.3L1440,0L1440,320L1413.3,320C1386.7,320,1333,320,1280,320C1226.7,320,1173,320,1120,320C1066.7,320,1013,320,960,320C906.7,320,853,320,800,320C746.7,320,693,320,640,320C586.7,320,533,320,480,320C426.7,320,373,320,320,320C266.7,320,213,320,160,320C106.7,320,53,320,27,320L0,320Z'/></svg>");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: bottom;
+}
+
+
+        .navv {
+            width: 95%;
+            margin: auto;
+            background-color: rgb(248, 116, 138);
+        }
+        .brand:hover{
+          color: rgb(232, 3, 41);
+        }
+
+        .navmain {
+            background-color: rgb(248, 116, 138);
+        }
+
+        #look {
+            color: rgb(246, 7, 47);
+        }
+
+        .brand {
+            color: rgb(232, 3, 41);
+            font-weight: 600;
+        }
+        #search{
+            color: white;
+            background-color: red;
+            border: 1px solid red;
+        }
+        #search:hover{
+            background-color: green;
+            color: white;
+            border: 1px solid yellow;
+        }
+
+        @media (max-width: 768px) {
+            .container-main {
+                flex-direction: column;
+                /* Stack card and table */
+            }
+
+            .card {
+                width: 100% !important;
+                /* Full width on mobile */
+            }
+
+            .table {
+                font-size: 12px;
+                /* Smaller text for better fit */
+            }
+
+            .table thead {
+                font-size: 10px;
+            }
+
+            .table-responsive {
+                overflow-x: auto;
+                /* Scroll table if needed */
+            }
+            #btnl{
+                font-size: 10px;
+                width: 50px;
+                margin-bottom: 2px;
+            }
+            body {
+    background-size: cover;   /* make sure it covers smaller screens */
+    background-position: bottom;
+      background-repeat: repeat;
+  }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="navmain">
+        <nav class="navbar navbar-expand-lg bg-body- navv">
+            <div class="container-fluid">
+                <a class="navbar-brand b brand" href="#">💍ShaadiConnect</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Register</a>
+                        </li>
+                        <li class="nav-item dropdown">
+
+
+                        </li>
+
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                        <button class="btn btn-outline-success" id="search" type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <div class="container-main">
+        <div class="card" style="width: 18rem;">
+            <img src="pexels-eliasdecarvalho-1375844.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Grecia Munoz</h5>
+                <p class="card-text">BE,Software Professional, Paris</p>
+                <p class="card-text">29 yrs, 5'7"</p>
+                <p id="look">Looking for: Suitable Match</p>
+            </div>
+
+
+        </div>
+        <table class="table ">
+            <thead>
+                <tr>
+                    <th scope="col">S.No</th>
+                    <th scope="col">Name</th>
+                    <th scope="col">Ocupation</th>
+                    <th scope="col">Age</th>
+                    <th scope="col">Annual Income</th>
+                    <th scope="col">Origin</th>
+                    <!-- <th scope="col">Religion</th> -->
+                    <th scope="col">Match%</th>
+                    <th scope="col">Like</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row">1</th>
+                    <td>Amul</td>
+                    <td>Software Developer</td>
+                    <td>27 yrs</td>
+                    <td>1.2 Cr</td>
+                    <td>Indian</td>
+                    <!-- <td>Hindu,Rajput</td> -->
+                    <td>98% ❤️</td>
+                    <td><button type="button" id="btnl" class="btn btn-success">Like</button>
+                        <button type="button" id="btnl" class="btn btn-danger">Dislike</button>
+                    </td>
+                </tr>
+                <tr>
+                    <th scope="row">2</th>
+                    <td>Miller</td>
+                    <td>Doctor</td>
+                    <td>30 yrs</td>
+                    <td>89L</td>
+                    <td>France</td>
+                    <!-- <td>Roman Catholic</td> -->
+                    <td>81% ❤️</td>
+                    <td><button type="button" id="btnl" class="btn btn-success">Like</button>
+                        <button type="button" id="btnl" class="btn btn-danger">Dislike</button>
+                    </td>
+                </tr>
+                <tr>
+                    <th scope="row">3</th>
+                    <td>John</td>
+                    <td>IT</td>
+                    <td>31 yrs</td>
+                    <td>90L</td>
+                    <td>England</td>
+                    <!-- <td>christian</td> -->
+                    <td>72% ❤️</td>
+                    <td><button type="button" id="btnl" class="btn btn-success">Like</button>
+                        <button type="button" id="btnl" class="btn btn-danger">Dislike</button>
+                    </td>
+                </tr>
+                <tr>
+                    <th scope="row">4</th>
+                    <td>Mark</td>
+                    <td>Dentist</td>
+                    <td>30 yrs</td>
+                    <td>1Cr</td>
+                    <td>Italy</td>
+                    <!-- <td>Roman</td> -->
+                    <td>69% ❤️</td>
+                    <td><button type="button" id="btnl" class="btn btn-success">Like</button>
+                        <button type="button" id="btnl" class="btn btn-danger">Dislike</button>
+                    </td>
+                </tr>
+                <tr>
+                    <th scope="row">5</th>
+                    <td>John</td>
+                    <td>Data-Scientist</td>
+                    <td>29 yrs</td>
+                    <td>1.4Cr</td>
+                    <td>Israel</td>
+                    <!-- <td>@mdo</td> -->
+                    <td>65% ❤️</td>
+                    <td><button type="button" id="btnl" class="btn btn-success">Like</button>
+                        <button type="button" id="btnl" class="btn btn-danger">Dislike</button>
+                    </td>
+                </tr>
+
+            </tbody>
+        </table>
+    </div>
+
+   
+</body>
+
+</html>
